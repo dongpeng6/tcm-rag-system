@@ -1,0 +1,114 @@
+TITLE: English
+URL: https://ctext.org/jinkui-yaolue/ens
+--------------------
+Chinese Text Project
+Chinese Text Project
+Simplified Chinese version
+Pre-Qin and Han
+->
+Chinese Medicine
+-> Jinkui Yaolue
+《金匮要略 - Jinkui Yaolue》
+Related discussion
+[Eastern Han] 170-219
+Library Resources
+底本：《四部丛刊初编》本《新编金匮要略方论》
+《金匮要略方论本义》
+《金匮要略直解》
+《金匮要略编注》
+《金匮要略广注》
+《金匮要略》
+[
+Show all
+]
+Full-text search
+Search
+Jinkui Yaolue
+for:
+Advanced
+Discussion
+大黄滑石汤，当为大黄硝石汤之误
+痰饮咳嗽病脉证并治 55
+[
+More (3 total)
+]
+腹满寒疝宿食病脉证治，大柴胡汤方有误
+Comment or ask a question about Jinkui Yaolue
+Library Resources
+（汉）张机述（晋）王叔和编（宋）林亿等诠次
+新编金匮要略方论
+《四部丛刊初编》本
+（清）程林撰
+金匮要略直解
+（清）沈明宗撰
+金匮要略编注
+（清）李彣撰
+金匮要略广注
+[
+More (6 total)
+]
+（清）魏荔彤撰
+金匮要略方论本义
+Related texts
+1.
+脏腑经络先后病脉证
+2.
+痓湿暍病脉证治
+3.
+百合狐惑阴阳毒病脉证治
+4.
+疟病脉证并治
+5.
+中风历节病脉证并治
+6.
+血痹虚劳病脉证并治
+7.
+肺痿肺痈咳嗽上气病脉证治
+8.
+奔肫气病脉证治
+9.
+胸痹心痛短气病脉证治
+10.
+腹满寒疝宿食病脉证治
+11.
+五脏风寒积聚病脉证并治
+12.
+痰饮咳嗽病脉证并治
+13.
+消渴小便利淋病脉证并治
+14.
+水气病脉证并治
+15.
+黄疸病脉证并治
+16.
+惊悸吐衄下血胸满瘀血病脉证治
+17.
+呕吐哕下利病脉证治
+18.
+疮痈肠痈浸淫病脉证并治
+19.
+趺蹶手指臂肿转筋阴狐疝蚘虫病证治
+20.
+妇人妊娠病脉证并治
+21.
+妇人产后病脉证治
+22.
+妇人杂病脉证并治
+23.
+杂疗方
+24.
+禽兽鱼虫禁忌并治
+25.
+果实菜谷禁忌并治
+Digital base text
+[
+?
+]
+A scanned version of the manuscript to which the digital edition of this text should conform is available in the Chinese Text Project Library. The Chinese Text Project edition of this text shown above is intended to follow the specified scanned source text in the Library section of the site except where explicitly noted. If you find any discrepancies, please report them so that they can be corrected.
+《四部丛刊初编》本《新编金匮要略方论》
+[
+Versions of this work
+]
+URN
+:
+ctp:jinkui-yaolue

@@ -1,0 +1,8 @@
+{
+  "timestamp": "2025-12-11T16:03:51.919279",
+  "total_samples": 5,
+  "overall_metrics": {
+    "context_relevance": {
+      "mean": 4.6,
+      "std": 3.78,
+      "min": 

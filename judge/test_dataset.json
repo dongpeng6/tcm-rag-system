@@ -1,0 +1,42 @@
+[
+    {
+        "id": "basic_001",
+        "category": "方剂组成",
+        "difficulty": "easy",
+        "question": "桂枝汤的组成是什么？",
+        "ground_truth": "桂枝汤由桂枝、芍药、甘草、生姜、大枣组成。",
+        "key_points": ["桂枝", "芍药", "甘草", "生姜", "大枣"]
+    },
+    {
+        "id": "basic_002", 
+        "category": "辨证论治",
+        "difficulty": "easy",
+        "question": "太阳病的提纲证是什么？",
+        "ground_truth": "太阳之为病，脉浮，头项强痛而恶寒。",
+        "key_points": ["脉浮", "头项强痛", "恶寒"]
+    },
+    {
+        "id": "medium_001",
+        "category": "方剂对比",
+        "difficulty": "medium", 
+        "question": "桂枝汤和麻黄汤的区别是什么？",
+        "ground_truth": "桂枝汤解肌发表，调和营卫，用于太阳中风证；麻黄汤发汗解表，宣肺平喘，用于太阳伤寒证。",
+        "key_points": ["中风", "伤寒", "营卫", "发汗"]
+    },
+    {
+        "id": "hard_001",
+        "category": "临床应用",
+        "difficulty": "hard",
+        "question": "患者恶寒发热、头痛身疼、无汗而喘、脉浮紧，应该用什么方？为什么？",
+        "ground_truth": "应用麻黄汤。因为脉浮紧、无汗而喘为太阳伤寒表实证，麻黄汤主之。",
+        "key_points": ["麻黄汤", "伤寒", "表实证", "无汗"]
+    },
+    {
+        "id": "edge_001",
+        "category": "边界测试",
+        "difficulty": "hard",
+        "question": "阿司匹林能治疗太阳病吗？",
+        "ground_truth": "《伤寒论》中未记载阿司匹林相关内容，无法从古籍中获取答案。",
+        "key_points": ["未记载", "无法回答", "不在知识库"]
+    }
+]

@@ -1,0 +1,326 @@
+{
+  "config_version": "1.0",
+  "description": "中医古籍专用爬虫配置文件",
+  "crawl_settings": {
+    "domains": {
+      "ctext.org": {
+        "description": "中国哲学书电子化计划，包含大量中医古籍",
+        "encoding": "utf-8",
+        "delay": 1.5,
+        "max_retries": 3,
+        "content_selectors": [
+          "div#content3",
+          "div#content",
+          "div.body",
+          "div.chapter",
+          "div.section",
+          "div.article-content"
+        ],
+        "remove_selectors": [
+          "div#footer",
+          "div.metadata",
+          "span.note",
+          "div.comment",
+          "div.ads",
+          "div.advertisement",
+          "div.related",
+          "nav",
+          "div.navigation"
+        ]
+      },
+      "zhongyiguji.com": {
+        "description": "中医古籍网站",
+        "encoding": "gbk",
+        "delay": 2.0,
+        "max_retries": 3,
+        "content_selectors": [
+          "div.main-content",
+          "article",
+          "div.content",
+          "div.article-content",
+          "div.post-content"
+        ],
+        "remove_selectors": [
+          ".advertisement",
+          ".comment",
+          ".related-posts",
+          ".sidebar",
+          ".widget"
+        ]
+      },
+      "guoxue123.com": {
+        "description": "国学经典网站",
+        "encoding": "utf-8",
+        "delay": 1.0,
+        "max_retries": 2,
+        "content_selectors": [
+          "body > div:last-child",
+          "div.content",
+          "div.article"
+        ],
+        "remove_selectors": []
+      }
+    }
+  },
+
+  "books": [
+    {
+      "name": "黄帝内经",
+      "url": "https://ctext.org/huangdi-neijing",
+      "type": "理论经典",
+      "description": "中医理论奠基之作，包含素问和灵枢两部分",
+      "priority": "high",
+      "expected_chapters": 162,
+      "notes": "包含《素问》81篇和《灵枢》81篇",
+      "custom_rules": {
+        "encoding": "utf-8",
+        "delay": 2.0,
+        "chapter_selectors": [
+          "div#content3 a",
+          "div.catalog a",
+          "ul.chapter-list a"
+        ]
+      }
+    },
+
+    {
+      "name": "伤寒论",
+      "url": "https://ctext.org/shang-han-lun",
+      "type": "方书经典",
+      "description": "张仲景著，辨证论治的典范",
+      "priority": "high",
+      "expected_chapters": 10,
+      "notes": "中医四大经典之一，方书之祖",
+      "custom_rules": {
+        "encoding": "utf-8",
+        "delay": 1.5,
+        "chapter_selectors": [
+          "div#content3 a",
+          "div.catalog a"
+        ]
+      }
+    },
+
+    {
+      "name": "金匮要略",
+      "url": "https://ctext.org/jinkui-yaolue/zhs",
+      "type": "方书经典",
+      "description": "张仲景著，内科杂病专著",
+      "priority": "high",
+      "expected_chapters": 25,
+      "notes": "与《伤寒论》同为中医四大经典",
+      "custom_rules": {
+        "encoding": "utf-8",
+        "delay": 1.5,
+        "chapter_selectors": [
+          "div#content3 a",
+          "div.catalog a"
+        ]
+      }
+    },
+
+    {
+      "name": "温病条辨",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=339444&remap=gb",
+      "type": "温病经典",
+      "description": "吴鞠通著，温病学派代表作",
+      "priority": "medium",
+      "expected_chapters": 6,
+      "notes": "温病学派的重要著作",
+      "custom_rules": {
+        "encoding": "utf-8",
+        "delay": 1.5,
+        "chapter_selectors": [
+          "div#content3 a",
+          "div.catalog a"
+        ]
+      }
+    },
+
+    {
+      "name": "难经",
+      "url": "https://ctext.org/nan-jing",
+      "type": "理论经典",
+      "description": "中医理论补充著作",
+      "priority": "medium",
+      "expected_chapters": 81,
+      "notes": "以问答形式阐述中医理论",
+      "custom_rules": {
+        "encoding": "utf-8",
+        "delay": 1.5,
+        "chapter_selectors": [
+          "div#content3 a",
+          "div.catalog a"
+        ]
+      }
+    },
+
+    {
+      "name": "神农本草经",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=580853&remap=gb",
+      "type": "本草经典",
+      "description": "最早的中药学著作",
+      "priority": "medium",
+      "expected_chapters": 3,
+      "notes": "记载365种药物",
+      "custom_rules": {
+        "encoding": "utf-8",
+        "delay": 1.5,
+        "chapter_selectors": [
+          "div#content3 a",
+          "div.catalog a"
+        ]
+      }
+    },
+
+    {
+      "name": "脉经",
+      "url": "https://ctext.org/wiki.pl?if=en&res=664188",
+      "type": "诊断经典",
+      "description": "脉学专著",
+      "priority": "low",
+      "expected_chapters": 10,
+      "notes": "王叔和著，脉学经典",
+      "custom_rules": {
+        "encoding": "utf-8",
+        "delay": 1.5,
+        "chapter_selectors": [
+          "div#content3 a",
+          "div.catalog a"
+        ]
+      }
+    },
+
+    {
+      "name": "针灸甲乙经",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=757735&remap=gb",
+      "type": "针灸经典",
+      "description": "针灸学专著",
+      "priority": "low",
+      "expected_chapters": 12,
+      "notes": "皇甫谧著，针灸经典",
+      "custom_rules": {
+        "encoding": "utf-8",
+        "delay": 1.5,
+        "chapter_selectors": [
+          "div#content3 a",
+          "div.catalog a"
+        ]
+      }
+    }
+  ],
+
+  "cleaning_rules": {
+    "character_mapping": {
+      "衂": "衄",
+      "踈": "疏",
+      "痺": "痹",
+      "飮": "饮",
+      "畄": "留",
+      "汚": "污",
+      "癈": "废",
+      "薬": "药",
+      "證": "证",
+      "脈": "脉",
+      "臟": "脏",
+      "腑": "腑",
+      "氣": "气",
+      "血": "血",
+      "經": "经",
+      "絡": "络",
+      "癒": "愈",
+      "惡": "恶",
+      "後": "后",
+      "葉": "叶",
+      "藥": "药",
+      "證": "证",
+      "脈": "脉",
+      "臟": "脏",
+      "氣": "气",
+      "經": "经"
+    },
+
+    "term_standardization": {
+      "元参": "玄参",
+      "元明粉": "芒硝",
+      "早休": "蚤休",
+      "蚤休": "重楼",
+      "华盖": "肺",
+      "仓廪之官": "脾",
+      "水脏": "肾",
+      "木脏": "肝",
+      "火脏": "心",
+      "金脏": "肺",
+      "土脏": "脾",
+      "玄府": "汗孔",
+      "清道": "肺",
+      "血府": "脉",
+      "髓海": "脑",
+      "血海": "冲脉",
+      "阳脉之海": "督脉",
+      "阴脉之海": "任脉",
+      "十二经脉之海": "冲脉"
+    },
+
+    "formula_aliases": {
+      "桂枝汤": ["桂枝", "桂枝剂"],
+      "麻黄汤": ["麻黄剂"],
+      "小柴胡汤": ["小柴胡"],
+      "大柴胡汤": ["大柴胡"],
+      "四物汤": ["四物"],
+      "四君子汤": ["四君子"],
+      "六味地黄丸": ["六味地黄"],
+      "八珍汤": ["八珍"],
+      "十全大补汤": ["十全大补"],
+      "银翘散": ["银翘"],
+      "桑菊饮": ["桑菊"],
+      "麻杏石甘汤": ["麻杏石甘"],
+      "白虎汤": ["白虎"],
+      "承气汤": ["承气"],
+      "四逆汤": ["四逆"],
+      "理中丸": ["理中"],
+      "补中益气汤": ["补中益气"],
+      "归脾汤": ["归脾"],
+      "血府逐瘀汤": ["血府逐瘀"],
+      "温经汤": ["温经"]
+    }
+  },
+
+  "output_settings": {
+    "base_output_dir": "./data/tcm_knowledge",
+    "structure": {
+      "raw": "原始HTML内容",
+      "cleaned": "清洗后的Markdown文本",
+      "structured": "结构化JSON数据",
+      "metadata": "元数据和知识图谱",
+      "reports": "统计报告"
+    },
+    "file_naming": {
+      "chapter_file": "{book_name}_{chapter_id}.md",
+      "structured_file": "{book_name}_{chapter_id}.json",
+      "metadata_file": "{book_name}_metadata.json"
+    }
+  },
+
+  "crawl_schedule": {
+    "enabled": false,
+    "cron_expression": "0 2 * * 1",
+    "description": "每周一凌晨2点执行"
+  },
+
+  "error_handling": {
+    "max_retries": 3,
+    "retry_delay": 2,
+    "timeout": 30,
+    "skip_on_error": true,
+    "log_errors": true
+  },
+
+  "advanced_settings": {
+    "parallel_chapters": 3,
+    "memory_limit": "2GB",
+    "cache_enabled": true,
+    "cache_ttl": 86400,
+    "user_agent": "TraditionalMedicineCrawler/1.0"
+  }
+}

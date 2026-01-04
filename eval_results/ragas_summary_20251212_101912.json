@@ -1,0 +1,9 @@
+{
+  "timestamp": "20251212_101912",
+  "provider": "deepseek",
+  "sample_count": 2,
+  "overall_scores": {
+    "faithfulness": null,
+    "answer_relevancy": null
+  }
+}

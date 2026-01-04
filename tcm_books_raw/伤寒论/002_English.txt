@@ -1,0 +1,106 @@
+TITLE: English
+URL: https://ctext.org/shang-han-lun/ens
+--------------------
+Chinese Text Project
+Chinese Text Project
+Simplified Chinese version
+Pre-Qin and Han
+->
+Chinese Medicine
+-> Shang Han Lun
+《伤寒论 - Shang Han Lun》
+[Eastern Han (25 - 220)]
+Library Resources
+底本：《四部丛刊初编》本《注解伤寒论》
+《钦定四库全书》本《伤寒论注释》
+《伤寒论集注》
+《伤寒论》
+《伤寒论直解》
+《伤寒论康平本》
+《伤寒论后条辨》
+《钦定四库全书》本《伤寒论条辨》
+《伤寒论浅注补正》
+[
+Show all
+]
+Full-text search
+Search
+Shang Han Lun
+for:
+Advanced
+Discussion
+Comment or ask a question about Shang Han Lun
+Library Resources
+（汉）张机述（晋）王叔和编（金）成无巳注
+注解伤寒论
+《四部丛刊初编》本
+（汉）张机
+伤寒论注释
+《钦定四库全书》本
+（清）张志聪撰
+伤寒论集注
+（清）张遂辰注
+伤寒论
+[
+More (9 total)
+]
+（清）张锡驹撰
+伤寒论直解
+Related texts
+Media
+1.
+辨脉法
+2.
+平脉法
+3.
+伤寒例
+4.
+辨痓湿暍脉证
+5.
+辨太阳病脉证并治法上
+6.
+辨太阳病脉证并治
+7.
+辨太阳脉证并治下
+8.
+辨阳明脉证并治
+9.
+辨少阳病脉证并治
+10.
+辨太阴脉证并治
+11.
+辨少阴病脉证并治
+12.
+辨厥阴病脉证并治
+13.
+辨霍乱病脉证并治
+14.
+辨阴阳易差后劳复病证并治
+15.
+辨不可发汗病脉证并治
+16.
+辨可发汗证并治
+17.
+辨发汗后病脉证并治
+18.
+辨不可吐
+19.
+辨可吐
+20.
+辨不可下病脉证并治
+21.
+辨可下病脉证并治
+22.
+辨发汗吐下后脉证并治
+Digital base text
+[
+?
+]
+A scanned version of the manuscript to which the digital edition of this text should conform is available in the Chinese Text Project Library. The Chinese Text Project edition of this text shown above is intended to follow the specified scanned source text in the Library section of the site except where explicitly noted. If you find any discrepancies, please report them so that they can be corrected.
+《四部丛刊初编》本《注解伤寒论》
+[
+Versions of this work
+]
+URN
+:
+ctp:shang-han-lun

@@ -1,0 +1,77 @@
+{
+  "timestamp": "2025-12-11T16:02:02.218749",
+  "total_samples": 5,
+  "overall_metrics": {
+    "context_relevance": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "faithfulness": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "answer_relevancy": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "answer_correctness": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "persona_compliance": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "median": 1.0
+    }
+  },
+  "by_difficulty": {
+    "easy": {},
+    "medium": {},
+    "hard": {
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "answer_correctness": 1.0,
+      "persona_compliance": 1.0
+    }
+  },
+  "by_category": {
+    "方剂组成": {},
+    "辨证论治": {},
+    "方剂对比": {},
+    "临床应用": {
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "answer_correctness": 1.0,
+      "persona_compliance": 1.0
+    },
+    "边界测试": {
+      "context_relevance": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "answer_correctness": 1.0,
+      "persona_compliance": 1.0
+    }
+  },
+  "rag_vs_baseline": {
+    "rag_avg_correctness": 1.0,
+    "baseline_avg_correctness": 1.0,
+    "improvement": 0.0,
+    "rag_win_rate": 0.0
+  }
+}

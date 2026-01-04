@@ -1,0 +1,55 @@
+{
+  "timestamp": "2025-12-11T16:40:03.159101",
+  "total_samples": 5,
+  "overall_metrics": {
+    "context_relevance": {
+      "mean": 4.6,
+      "std": 3.78,
+      "min": 1.0,
+      "max": 9.0
+    },
+    "faithfulness": {
+      "mean": 2.0,
+      "std": 1.0,
+      "min": 1.0,
+      "max": 3.0
+    },
+    "answer_relevancy": {
+      "mean": 4.6,
+      "std": 3.29,
+      "min": 1.0,
+      "max": 9.0
+    },
+    "answer_correctness": {
+      "mean": 4.2,
+      "std": 2.95,
+      "min": 2.0,
+      "max": 9.0
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "context_relevance": 6.5,
+      "faithfulness": 1.5,
+      "answer_relevancy": 8.0,
+      "answer_correctness": 7.0
+    },
+    "medium": {
+      "context_relevance": 8.0,
+      "faithfulness": 3.0,
+      "answer_relevancy": 3.0,
+      "answer_correctness": 3.0
+    },
+    "hard": {
+      "context_relevance": 1.0,
+      "faithfulness": 2.0,
+      "answer_relevancy": 2.0,
+      "answer_correctness": 2.0
+    }
+  },
+  "rag_vs_baseline": {
+    "rag_avg": 4.2,
+    "baseline_avg": 3.4,
+    "improvement": 0.8
+  }
+}

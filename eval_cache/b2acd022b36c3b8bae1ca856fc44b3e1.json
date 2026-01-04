@@ -1,0 +1,1 @@
+{"score": 1, "reason": "AI回答完全未涉及检索内容，而是返回了一个技术错误信息（“无法连接 Ollama: 404 Client Error: Not Found for url: http://localhost:11434/api/generate”）。这属于严重幻觉，因为回答内容在原文中完全找不到任何依据，且与中医文献审核任务无关。", "hallucinations": ["无法连接 Ollama: 404 Client Error: Not Found for url: http://localhost:11434/api/generate"]}

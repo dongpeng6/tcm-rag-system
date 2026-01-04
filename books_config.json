@@ -1,0 +1,52 @@
+{
+    "settings": {
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36",
+        "base_url": "https://ctext.org",
+        "delay_range": [15, 25],
+        "output_dir": "./tcm_books_raw",
+        "clean_dir": "./tcm_books_clean"
+    },
+    "books": [
+        {
+            "title": "神农本草经",
+            "url": "https://ctext.org/wiki.pl?if=gb&res=580853",
+            "keyword": "chapter"
+        },
+        {
+            "title": "伤寒论",
+            "url": "https://ctext.org/shang-han-lun/zhs",
+            "keyword": "shang-han-lun"
+        },
+        {
+            "title": "金匮要略",
+            "url": "https://ctext.org/jinkui-yaolue/zhs",
+            "keyword": "jinkui-yaolue"
+        },
+        {
+            "title": "黄帝内经-素问",
+            "url": "https://ctext.org/huangdi-neijing/zhs",
+            "keyword": "huangdi-neijing"
+        },
+        {
+            "title": "温病条辨",
+            "url": "https://ctext.org/wiki.pl?if=gb&res=339444",
+            "keyword": "chapter"
+        },
+      
+        {
+            "title": "脉经",
+            "url": "https://ctext.org/wiki.pl?if=en&res=664188",
+            "keyword": "chapter"
+        },
+        {
+            "title": "针灸甲乙经",
+            "url": "https://ctext.org/wiki.pl?if=gb&res=757735",
+            "keyword": "chapter"
+        },
+        {
+            "title": "难经",
+            "url": "https://ctext.org/nan-jing/zhs",
+            "keyword": "nan-jing"
+        }
+    ]
+}

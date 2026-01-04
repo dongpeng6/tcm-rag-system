@@ -1,0 +1,29 @@
+TITLE: 遲疾短長雜脈法第十三
+URL: https://ctext.org/wiki.pl?if=en&chapter=411870#遲疾短長雜脈法第十三
+--------------------
+Please confirm that you are human! 敬請輸入認證圖案
+Please confirm that you are a human user and not an automated program by entering the letters shown in the image below and clicking "OK":
+請輸入下述認證圖案中的字並點擊“OK”，以便確認您是真人而並非電腦軟體：
+Validation image:
+認證圖案：
+Type the letters in the above image:
+輸入上述認證圖案中的字：
+If you are seeing this message frequently, this is because ctext.org assigns a low trust value to your access patterns. Trust is calculated based on a number of indicators, primarily the prior actions of users with similar access patterns to your own.
+The more ctext trusts you, the less frequently it will show you this page.
+若您經常遇到此一頁面，這就代表ctext.org認為您目前的使用方式似乎有可疑之處。這種判斷是根據各種指標而定的，特別是其它與您訪問記錄類似的使用者過去的訪問記錄。
+本站越信任您，它就越少要求您輸入驗證碼。
+To increase the trust assigned to your use of ctext:
+若希望讓本站更信任您的使用，建議採取以下手段：
+If accessing from within a university,
+ask your university library to
+subscribe
+.
+若從學術性機構訪問，請建議您的學術構
+訂購ctext.org
+。
+Create an account and make constructive edits to the wiki.
+All edits are manually reviewed
+before trust is assigned - please read the instructions and policies before making edits.
+建立帳戶並參與維基區的編輯活動。
+請留意：所有編輯活動將會經過人工驗證後
+系統才會作信任判斷。敬請參考相關的使用說明和政策再進行編輯。
